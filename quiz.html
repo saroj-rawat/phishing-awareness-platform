@@ -3,6 +3,7 @@
 
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Security Quiz</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,13 +14,12 @@
 
 <!-- Navigation -->
 
-<div class="navigation">
+<nav class="navigation" aria-label="Main navigation">
 <a href="index.html"> 🏠 Home </a>
 <a href="email-viewer.html"> 📧 Threat Analysis</a>
 <a href="tips.html"> 🛡️ Safety Tips</a>
-<a href="quiz.html" class="active-link"> 📝 Security Quiz</a>
-
-</div>
+<a href="quiz.html" class="active-link" aria-current="page"> 📝 Security Quiz</a>
+</nav>
 
 <h1>SECURITY AWARENESS QUIZ</h1>
 
@@ -345,17 +345,25 @@ Submit Quiz
 function checkAnswers(){
 
 let score = 0;
+
 let answered = 0;
 
-for(let i = 1; i <= 12; i++){
+let answers = {};
 
-let answer = document.querySelector('input[name="q' + i + '"]:checked');
+
+for(let i=1;i<=12;i++){
+
+let answer = document.querySelector('input[name="q'+i+'"]:checked');
+
 
 if(answer){
 
 answered++;
 
-if(answer.value == "1"){
+answers["q"+i] = answer.value;
+
+
+if(answer.value=="1"){
 
 score++;
 
@@ -365,7 +373,8 @@ score++;
 
 }
 
-if(answered < 12){
+
+if(answered<12){
 
 alert("Please answer all 12 questions before submitting the quiz.");
 
@@ -373,9 +382,12 @@ return;
 
 }
 
-localStorage.setItem("quizScore", score);
 
-window.location.href = "report.html";
+localStorage.setItem("quizScore",score);
+
+localStorage.setItem("quizAnswers",JSON.stringify(answers));
+
+window.location.href="report.html";
 
 }
 

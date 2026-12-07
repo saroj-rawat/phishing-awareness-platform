@@ -4,6 +4,7 @@
 
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Final Awareness Report</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -70,6 +71,14 @@ Below is a summary of your assessment and phishing awareness level.
 
 </div>
 
+<div class="report-box">
+
+<h2>📝 Quiz Explanations</h2>
+
+<div id="explanations"></div>
+
+</div>
+
 <div class="hero">
 
 <h2>🏆 Training Outcome</h2>
@@ -104,32 +113,22 @@ Return Home
 
 let score = Number(localStorage.getItem("quizScore"));
 
+let answers = JSON.parse(localStorage.getItem("quizAnswers")) || {};
+
 let accuracy = Math.round((score / 12) * 100);
+
 
 document.getElementById("correct").innerHTML = score + " / 12";
 
 document.getElementById("accuracy").innerHTML = accuracy + "%";
 
+
 if(score >= 11){
 
 document.getElementById("level").innerHTML = "🟢 Excellent";
 
-document.getElementById("summary").innerHTML = "You demonstrated an excellent understanding of phishing awareness. You successfully identified phishing emails, suspicious website links, social engineering techniques, and online safety best practices with very high accuracy.";
-
-document.getElementById("skills").innerHTML = `
-<p>✔ Identified phishing emails correctly.</p>
-<p>✔ Recognized suspicious website URLs.</p>
-<p>✔ Detected fake websites and domains.</p>
-<p>✔ Understood social engineering techniques.</p>
-<p>✔ Applied safe online security practices.</p>
-`;
-
-document.getElementById("recommendation").innerHTML = `
-<p>✔ Continue verifying sender email addresses.</p>
-<p>✔ Always inspect website URLs carefully.</p>
-<p>✔ Stay cautious of urgent or unexpected requests.</p>
-<p>✔ Continue following cybersecurity best practices.</p>
-`;
+document.getElementById("summary").innerHTML =
+"You demonstrated an excellent understanding of phishing awareness. You successfully identified phishing emails, suspicious website links, and common social engineering techniques with very high accuracy.";
 
 }
 
@@ -137,22 +136,8 @@ else if(score >= 8){
 
 document.getElementById("level").innerHTML = "🔵 Good";
 
-document.getElementById("summary").innerHTML = "You demonstrated a good understanding of phishing awareness. Most phishing indicators were identified correctly, although a few warning signs were missed.";
-
-document.getElementById("skills").innerHTML = `
-<p>✔ Recognized most phishing emails.</p>
-<p>✔ Identified suspicious website links.</p>
-<p>✔ Understood basic social engineering tactics.</p>
-<p>❌ Missed some phishing warning signs.</p>
-<p>❌ Needs more practice identifying fake domains.</p>
-`;
-
-document.getElementById("recommendation").innerHTML = `
-<p>✔ Review phishing email examples again.</p>
-<p>✔ Practice identifying fake website URLs.</p>
-<p>✔ Be cautious of unexpected attachments.</p>
-<p>✔ Continue improving your phishing awareness.</p>
-`;
+document.getElementById("summary").innerHTML =
+"You demonstrated a good understanding of phishing awareness. Most phishing indicators were identified correctly, although a few warning signs were missed.";
 
 }
 
@@ -160,22 +145,8 @@ else if(score >= 5){
 
 document.getElementById("level").innerHTML = "🟡 Fair";
 
-document.getElementById("summary").innerHTML = "You understand the basic concepts of phishing awareness, but several phishing indicators were missed during the assessment.";
-
-document.getElementById("skills").innerHTML = `
-<p>✔ Basic understanding of phishing attacks.</p>
-<p>✔ Recognized some suspicious links.</p>
-<p>❌ Missed several phishing indicators.</p>
-<p>❌ Difficulty identifying fake websites.</p>
-<p>❌ Needs improvement recognizing social engineering.</p>
-`;
-
-document.getElementById("recommendation").innerHTML = `
-<p>✔ Review the Threat Analysis page.</p>
-<p>✔ Study the URL Risk Analyzer examples.</p>
-<p>✔ Read the Safety Tips carefully.</p>
-<p>✔ Retake the quiz after reviewing the material.</p>
-`;
+document.getElementById("summary").innerHTML =
+"You understand the basic concepts of phishing awareness, but several phishing indicators were missed during the assessment.";
 
 }
 
@@ -183,24 +154,204 @@ else{
 
 document.getElementById("level").innerHTML = "🔴 Needs Improvement";
 
-document.getElementById("summary").innerHTML = "Your assessment indicates that additional phishing awareness training is recommended before identifying phishing attacks confidently.";
-
-document.getElementById("skills").innerHTML = `
-<p>✔ Completed the phishing awareness training.</p>
-<p>❌ Difficulty identifying phishing emails.</p>
-<p>❌ Difficulty recognizing suspicious URLs.</p>
-<p>❌ Limited understanding of social engineering techniques.</p>
-<p>❌ Needs additional cybersecurity awareness training.</p>
-`;
-
-document.getElementById("recommendation").innerHTML = `
-<p>✔ Review all phishing email examples.</p>
-<p>✔ Learn how to identify suspicious URLs.</p>
-<p>✔ Read the Safety Tips page completely.</p>
-<p>✔ Retake the quiz after additional practice.</p>
-`;
+document.getElementById("summary").innerHTML =
+"Your assessment indicates that additional phishing awareness training is recommended before identifying phishing attacks confidently.";
 
 }
+
+
+/* Skills */
+
+let skills = "";
+
+
+if(score >= 9){
+
+skills += "✔ Identified phishing emails correctly<br>";
+
+}
+
+else{
+
+skills += "✖ Needs more practice identifying phishing emails<br>";
+
+}
+
+
+if(score >= 8){
+
+skills += "✔ Recognized suspicious website links<br>";
+
+}
+
+else{
+
+skills += "✖ Needs more practice recognizing suspicious website links<br>";
+
+}
+
+
+if(score >= 7){
+
+skills += "✔ Understood basic social engineering techniques<br>";
+
+}
+
+else{
+
+skills += "✖ Needs more practice understanding social engineering techniques<br>";
+
+}
+
+
+if(score >= 6){
+
+skills += "✔ Applied safe online security practices";
+
+}
+
+else{
+
+skills += "✖ Needs more practice applying safe online security practices";
+
+}
+
+
+document.getElementById("skills").innerHTML = skills;
+
+
+/* Recommendations */
+
+let recommendations = "";
+
+
+if(score < 12){
+
+recommendations += "• Review the phishing examples again.<br>";
+
+}
+
+if(score < 10){
+
+recommendations += "• Practice identifying suspicious website URLs.<br>";
+
+}
+
+if(score < 8){
+
+recommendations += "• Review the Safety Tips page carefully.<br>";
+
+}
+
+if(score < 6){
+
+recommendations += "• Retake the quiz after reviewing the learning material.<br>";
+
+}
+
+if(score == 12){
+
+recommendations =
+"• Continue verifying sender email addresses.<br>" +
+"• Always inspect website URLs carefully.<br>" +
+"• Remain cautious of urgent requests.<br>" +
+"• Continue following cybersecurity best practices.";
+
+}
+
+
+document.getElementById("recommendation").innerHTML = recommendations;
+
+
+/* Quiz Explanations */
+
+let explanations = "";
+
+
+let explanationList = [
+
+"Phishing emails often use fake sender addresses or impersonate trusted organizations.",
+
+"Suspicious links should be checked carefully before clicking, especially when they use unusual domains or shortened URLs.",
+
+"Urgent or threatening language is commonly used by attackers to pressure users into making quick decisions.",
+
+"Legitimate organizations generally do not ask users to provide passwords or OTPs through unexpected emails.",
+
+"An HTTPS connection encrypts communication, but HTTPS alone does not prove that a website is legitimate.",
+
+"Unexpected attachments can contain malicious files and should be treated carefully.",
+
+"Checking the actual domain name can help identify fake websites that imitate legitimate organizations.",
+
+"Social engineering relies on manipulating people through trust, fear, urgency, curiosity, or authority.",
+
+"Multi-Factor Authentication provides an additional security layer beyond a password.",
+
+"Users should report suspicious emails instead of replying to them or clicking their links.",
+
+"QR-code phishing can direct users to fraudulent websites, so QR codes should also be treated carefully.",
+
+"Business email compromise can involve attackers impersonating trusted people or organizations to trick users into taking harmful actions."
+
+];
+
+
+let questionTitles = [
+
+"Question 1",
+
+"Question 2",
+
+"Question 3",
+
+"Question 4",
+
+"Question 5",
+
+"Question 6",
+
+"Question 7",
+
+"Question 8",
+
+"Question 9",
+
+"Question 10",
+
+"Question 11",
+
+"Question 12"
+
+];
+
+
+for(let i=1;i<=12;i++){
+
+let answer = answers["q"+i];
+
+if(answer == "1"){
+
+explanations +=
+"<p><strong>✔ " + questionTitles[i-1] + " — Correct</strong><br>" +
+explanationList[i-1] +
+"</p>";
+
+}
+
+else{
+
+explanations +=
+"<p><strong>✖ " + questionTitles[i-1] + " — Incorrect</strong><br>" +
+explanationList[i-1] +
+"</p>";
+
+}
+
+}
+
+
+document.getElementById("explanations").innerHTML = explanations;
 
 </script>
 

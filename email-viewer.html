@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Threat Analysis Module</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -10,18 +11,18 @@
 <div class="app-container">
 
     <!-- Navigation -->
-<div class="navigation">
+<nav class="navigation" aria-label="Main navigation">
 <a href="index.html"> 🏠 Home </a>
-<a href="email-viewer.html" class="active-link"> 📧 Threat Analysis</a>
+<a href="email-viewer.html" class="active-link" aria-current="page">📧 Threat Analysis</a>
 <a href="tips.html"> 🛡️ Safety Tips</a>
 <a href="quiz.html"> 📝 Security Quiz</a>
 
-</div>
+</nav>
 
 <h1> PHISHING ATTACK EXAMPLES </h1>
 
 <p>
-Review the email examples below and learn how attackers use phishing
+Review the examples below and learn how attackers use phishing
 techniques to trick users into revealing sensitive information.
 </p>
 <br> <br>
@@ -281,6 +282,1267 @@ The email includes a website link that asks users to verify their account immedi
 </div>
 <br><br>
 
+<!-- Example 4 -->
+
+<h2>🟪 Example 4 - Fake Password Reset Email</h2>
+
+<p>
+This email is designed to look like a normal password reset request. Try to identify the warning signs before reading the explanation.
+</p>
+
+<div class="warning-box">
+
+<div class="meta-line">
+<span class="highlight">From:</span>
+account-security@company-password-reset.com
+<span class="danger-text">(Suspicious Sender Domain)</span>
+</div>
+
+<div class="meta-line">
+<span class="highlight">Subject:</span>
+Your Password Will Expire Today
+</div>
+
+<div class="email-body">
+
+<p>Hello User,</p>
+
+<p>
+Your account password is scheduled to expire today.
+</p>
+
+<p>
+To prevent losing access to your account, please confirm your password immediately.
+</p>
+
+<p>
+<span class="highlight">Reset Password</span>
+</p>
+
+<a class="email-link" href="https://company-password-reset.com/login" onclick="return false;">
+https://company-password-reset.com/login
+</a>
+
+<p>
+If you do not complete this process within 2 hours, your account may be temporarily locked.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This Email Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Suspicious Sender Domain</span><br>
+The sender uses a password-reset domain that is different from the organization's official domain.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Password Request</span><br>
+The email creates pressure by claiming that the password will expire immediately.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Requests Sensitive Information</span><br>
+The message asks the user to confirm their password through an unexpected email link.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Suspicious Website</span><br>
+The website address uses a domain that looks related to the organization but is not the official domain.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Short Deadline</span><br>
+The two-hour deadline creates urgency and encourages the user to act without verifying the request.
+</p>
+
+</div>
+
+</div>
+
+<br><br>
+
+<!-- Example 5 -->
+
+<h2>🟧 Example 5 - Fake Invoice Email</h2>
+
+<p>
+This email is designed to trick the user into believing they have an unpaid invoice. Look for warning signs before reading the explanation.
+</p>
+
+<div class="warning-box">
+
+<div class="meta-line">
+<span class="highlight">From:</span>
+billing@company-payment-alert.com
+<span class="danger-text">(Suspicious Sender Domain)</span>
+</div>
+
+<div class="meta-line">
+<span class="highlight">Subject:</span>
+Urgent: Outstanding Invoice Requires Payment
+</div>
+
+<div class="email-body">
+
+<p>Hello Customer,</p>
+
+<p>
+Our records show that your account has an outstanding invoice of <strong>$487.50</strong>.
+</p>
+
+<p>
+Please review the invoice and complete the payment immediately to avoid additional charges or account restrictions.
+</p>
+
+<p>
+<span class="highlight">View Invoice and Make Payment</span>
+</p>
+
+<a class="email-link" href="https://company-payment-alert.com/invoice" onclick="return false;">
+https://company-payment-alert.com/invoice
+</a>
+
+<p>
+If payment is not completed within 24 hours, further action may be taken against your account.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This Email Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Suspicious Sender Domain</span><br>
+The sender uses a payment-related domain that is different from the organization's official domain.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Unexpected Invoice</span><br>
+The email claims that the user has an unpaid invoice even though they may not have made any purchase.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Payment Request</span><br>
+The message pressures the user to make a payment immediately.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Suspicious Payment Website</span><br>
+The payment link uses a domain that looks related to the organization but is not the official website.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Short Deadline</span><br>
+The 24-hour deadline creates pressure and may cause the user to make a payment without verifying the invoice.
+</p>
+
+</div>
+
+</div>
+
+<br><br>
+
+<!-- Example 6 -->
+
+<h2>🟫 Example 6 - Malicious Attachment Email</h2>
+
+<p>
+This email demonstrates how attackers may use unexpected attachments to deliver phishing or malware-related threats. The attachment shown here is fictional and is not a real malicious file.
+</p>
+
+<div class="warning-box">
+
+<div class="meta-line">
+<span class="highlight">From:</span>
+accounts@company-billing-alert.com
+<span class="danger-text">(Suspicious Sender Domain)</span>
+</div>
+
+<div class="meta-line">
+<span class="highlight">Subject:</span>
+Urgent: Invoice Payment Confirmation Required
+</div>
+
+<div class="email-body">
+
+<p>Hello Customer,</p>
+
+<p>
+Please find your latest invoice attached to this email.
+</p>
+
+<p>
+Your payment is currently pending. Open the attached file and review the invoice immediately to avoid interruption of your account.
+</p>
+
+<p>
+<span class="highlight">Attachment:</span>
+Invoice_2026.zip
+</p>
+
+<p>
+Please review the attached document within 24 hours.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This Email Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Unexpected Attachment</span><br>
+The email contains an attachment that the user was not expecting. Unexpected files should be treated carefully.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Suspicious File Type</span><br>
+The attachment is a ZIP archive. Attackers may use compressed files to hide or deliver unwanted content.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Suspicious Sender Domain</span><br>
+The sender's domain is different from the organization's official domain.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Language</span><br>
+The email pressures the user to open the attachment quickly by mentioning a pending payment and possible account interruption.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Short Deadline</span><br>
+The 24-hour deadline encourages the user to act quickly instead of verifying the message first.
+</p>
+
+</div>
+
+</div>
+
+<br><br>
+<!-- Example 7 -->
+<h2>🟦 Example 7 - QR-Code Phishing</h2>
+
+<p>
+This scenario demonstrates how attackers can use QR codes to redirect users to suspicious websites.
+</p>
+
+<div class="warning-box">
+
+<div class="meta-line">
+<span class="highlight">Message:</span>
+Security Verification Required
+</div>
+
+<div class="email-body">
+
+<p>Hello User,</p>
+
+<p>
+Your account requires a security verification.
+</p>
+
+<p>
+Scan the QR code below to verify your account and prevent temporary account restrictions.
+</p>
+
+<div class="qr-box">
+
+<p>
+<strong>📱 Scan to verify your account</strong>
+</p>
+
+<img src="qr-code.png" alt="QR code for account verification" class="qr-code">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Threat Analysis -->
+
+<h2>Why This QR Code Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Unexpected QR Code</span><br>
+The message asks the user to scan a QR code to complete an account-security action.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Hidden Destination</span><br>
+A QR code can hide the website address until it is scanned.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Language</span><br>
+The message creates pressure by warning that the account may be restricted.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Possible Credential Theft</span><br>
+A malicious QR code could redirect the user to a fake login page designed to steal credentials.
+</p>
+
+</div>
+
+</div>
+
+<!-- Example 8 -->
+
+<h2>🟦 Example 8 - OAuth Consent Phishing</h2>
+
+<p>
+This scenario demonstrates how attackers can trick users into granting a suspicious application access to their account.
+</p>
+
+<div class="threat-simulator">
+
+<div class="meta-line">
+<span class="highlight">Security Verification</span>
+</div>
+
+<div class="email-body">
+
+<p>
+A third-party application is requesting permission to access your account.
+</p>
+
+<div class="oauth-box">
+
+<h3>🔐 Account Access Request</h3>
+
+<p>
+<strong>Application:</strong> Account Security Manager
+</p>
+
+<p>
+<strong>Developer:</strong> Unknown Developer
+</p>
+
+<p>
+This application is requesting access to your account.
+</p>
+
+<div class="oauth-permissions">
+
+<p><strong>This application can:</strong></p>
+
+<ul>
+<li>Read your profile information</li>
+<li>View your email address</li>
+<li>Access your account information</li>
+<li>Continue accessing your information after you leave this page</li>
+</ul>
+
+</div>
+
+<div class="oauth-buttons">
+
+<button class="oauth-allow" type="button" onclick="return false;">
+Allow Access
+</button>
+
+<button class="oauth-cancel" type="button" onclick="return false;">
+Cancel
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- OAuth Threat Analysis -->
+
+<h2>Why This OAuth Request Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Unknown Application</span><br>
+The application name does not clearly identify a trusted service or organization.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Unknown Developer</span><br>
+The developer information is vague and does not provide a trustworthy identity.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Excessive Permissions</span><br>
+The application requests access to several types of account information that may not be necessary for its stated purpose.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Long-Term Access</span><br>
+The request indicates that the application may continue accessing information after the user leaves the page.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Social Engineering</span><br>
+Attackers can use familiar-looking authorization requests to convince users to grant access without carefully reviewing the permissions.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Before granting an application access to your account, check the application name, developer, requested permissions, and whether the access is actually necessary.
+</p>
+
+</div>
+
+<!-- Example 9 -->
+
+<h2>🟦 Example 9 - Fake Tech-Support Scam</h2>
+
+<p>
+This scenario demonstrates how attackers can use fake security warnings to scare users into contacting fraudulent technical support.
+</p>
+
+<div class="tech-support-box">
+
+<div class="fake-browser-bar">
+
+<span>🔒</span>
+<span>security-check.example</span>
+
+</div>
+
+<div class="fake-warning">
+
+<h2>⚠️ Security Warning</h2>
+
+<p>
+Your device may be infected with malicious software.
+</p>
+
+<p>
+Immediate action is required to prevent further damage to your device.
+</p>
+
+<div class="support-number">
+📞 Technical Support: 1-800-555-0199
+</div>
+
+<button class="fake-support-btn" type="button" onclick="return false;">
+Contact Support
+</button>
+
+<p class="small-warning">
+Do not close this window. Your device may be at risk.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This Warning Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Fear-Based Warning</span><br>
+The message uses fear by claiming that the device may be infected and requires immediate action.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Fake Security Alert</span><br>
+A webpage can display a warning that looks like a system or antivirus message without actually detecting anything on the device.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Support Request</span><br>
+The warning encourages the user to contact a phone number immediately instead of using the organization's official support channels.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Request for Remote Access</span><br>
+Fraudulent technical-support scams may attempt to convince users to install remote-access software or give control of their device to an attacker.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Pressure to Stay on the Page</span><br>
+Instructions such as "Do not close this window" are designed to prevent the user from calmly checking the warning through another trusted source.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Do not call a support number shown in an unexpected browser warning. Close the page and contact the company's official support service using a trusted website or phone number.
+</p>
+
+</div>
+<!-- Example 10 -->
+
+<h2>🟦 Example 10 - Smishing (SMS Phishing)</h2>
+
+<p>
+This scenario demonstrates how attackers can use text messages to trick users into visiting fake websites or providing sensitive information.
+</p>
+
+<div class="sms-box">
+
+<div class="sms-header">
+📱 Messages
+</div>
+
+<div class="sms-message">
+
+<p class="sms-sender">
+Delivery Service
+</p>
+
+<p>
+Your package could not be delivered because the delivery fee has not been paid.
+</p>
+
+<p>
+Please pay the outstanding <strong>₹49</strong> delivery fee to reschedule your delivery.
+</p>
+
+<div class="sms-link">
+delivery-check.example
+</div>
+
+<p class="sms-urgent">
+Complete the payment within 24 hours to avoid returning the package.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This SMS Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Unexpected Message</span><br>
+The user was not expecting a payment request from the delivery service.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Small Payment Request</span><br>
+A small amount such as ₹49 can make the request appear harmless and encourage the user to continue.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Suspicious Website</span><br>
+The message directs the user to a website instead of the delivery company's official application or website.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgency</span><br>
+The message creates pressure by claiming that the package will be returned if the payment is not completed quickly.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Possible Information Theft</span><br>
+A fake payment page could attempt to collect card details, passwords, or other sensitive information.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Do not use payment links received through unexpected text messages. Open the company's official application or website yourself and check the delivery status there.
+</p>
+
+</div>
+<!-- Example 11 -->
+
+<h2>🟦 Example 11 - Social Media Account Phishing</h2>
+
+<p>
+This scenario demonstrates how attackers can use fake account warnings to trick users into entering their social media login credentials.
+</p>
+
+<div class="social-box">
+
+<div class="social-header">
+📱 Account Security
+</div>
+
+<div class="social-content">
+
+<div class="social-alert">
+⚠️
+</div>
+
+<h3>Account Verification Required</h3>
+
+<p>
+Your account has been temporarily restricted because of unusual activity.
+</p>
+
+<p>
+Verify your account within 24 hours to prevent permanent restrictions.
+</p>
+
+<div class="fake-login">
+
+<label>Username or Email</label>
+
+<input type="text" placeholder="Enter username or email" disabled>
+
+<label>Password</label>
+
+<input type="password" placeholder="Enter password" disabled>
+
+<button type="button" onclick="return false;">
+Verify Account
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This Social Media Page Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Account Threat</span><br>
+The page claims that the account will be restricted or removed unless the user takes immediate action.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Deadline</span><br>
+The 24-hour deadline creates pressure and may prevent the user from checking whether the warning is genuine.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Credential Request</span><br>
+The page asks for a username and password through an unexpected verification process.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Fake Login Page</span><br>
+A phishing page can imitate the appearance of a legitimate social media login screen while sending entered credentials to an attacker.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Unexpected Verification</span><br>
+Users should verify account warnings through the official application or website rather than using a login page reached through an unexpected message or link.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Do not enter your password into an unexpected account-verification page. Open the official social media application or website yourself and check for security notifications there.
+</p>
+
+</div>
+
+<!-- Example 12 -->
+
+<h2>🟦 Example 12 - Fake AI Tool Phishing</h2>
+
+<p>
+This scenario demonstrates how attackers can use the popularity of artificial intelligence tools to create convincing phishing websites.
+</p>
+
+<div class="ai-phishing-box">
+
+<div class="ai-header">
+
+<div class="ai-logo">
+✦
+</div>
+
+<div class="ai-name">
+NeuraAI
+</div>
+
+<div class="ai-badge">
+PRO
+</div>
+
+</div>
+
+
+<div class="ai-content">
+
+<div class="ai-offer">
+<h2>Unlock Premium AI</h2>
+
+<p>
+Get unlimited access to advanced AI features for free.
+</p>
+
+<div class="ai-features">
+
+<div>✦ Unlimited AI conversations</div>
+<div>✦ Advanced image generation</div>
+<div>✦ Premium AI models</div>
+
+</div>
+
+</div>
+
+
+<div class="ai-login">
+
+<h3>Continue to NeuraAI</h3>
+
+<p>
+Sign in to unlock your free premium access.
+</p>
+
+<button class="ai-google-btn" type="button" onclick="return false;">
+<span>G</span>
+Continue with Google
+</button>
+
+<p class="ai-small-text">
+By continuing, you agree to the service terms.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This AI Website Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Free Premium Offer</span><br>
+The website promises unlimited access to premium AI features without requiring payment.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">AI Hype as a Lure</span><br>
+Popular AI tools can attract users who are looking for free access to premium features, making them useful themes for phishing campaigns.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Unexpected Login Request</span><br>
+The user is asked to sign in before receiving the promised features.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Third-Party Authentication</span><br>
+A fake website may imitate a familiar sign-in option to make the page appear trustworthy.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Suspicious Website</span><br>
+Users should check the website address carefully instead of assuming that an AI-themed website is operated by a legitimate AI provider.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Credential Theft Risk</span><br>
+A fake login page can be designed to collect usernames, passwords, or other account information.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Before signing in to an AI service, check the website address and make sure you are using the provider's official website. Be especially careful with offers promising free premium access.
+</p>
+
+</div>
+<!-- Example 13 -->
+
+<h2>🟦 Example 13 - Deepfake Impersonation Scam</h2>
+
+<p>
+This scenario demonstrates how attackers can use AI-generated audio, video, or messages to impersonate a trusted person.
+</p>
+
+<div class="deepfake-box">
+
+<div class="deepfake-header">
+🎥 Urgent Video Message
+</div>
+
+<div class="deepfake-content">
+
+<div class="deepfake-avatar">
+👤
+</div>
+
+<h3>Message from "Alex"</h3>
+
+<p class="deepfake-status">
+⚠️ Urgent Request
+</p>
+
+<div class="deepfake-message">
+
+<p>
+"I'm having trouble accessing my account right now."
+</p>
+
+<p>
+"Can you send the payment to this new account for me? I'll explain everything later."
+</p>
+
+</div>
+
+<div class="deepfake-warning">
+⚠️ Identity verification is recommended before taking action.
+</div>
+
+<button class="deepfake-btn" type="button" onclick="return false;">
+Send Payment
+</button>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This Message Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Impersonation</span><br>
+The attacker attempts to appear as someone the victim already knows and trusts.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Financial Request</span><br>
+The message asks the recipient to transfer money while discouraging a normal verification process.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">AI-Generated Content</span><br>
+Modern AI tools can be used to create convincing fake voices, images, videos, and messages that imitate real people.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Change in Normal Behaviour</span><br>
+A sudden request for a new payment method or unusual financial action should be independently verified.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Trust Is Not Proof</span><br>
+Even if a voice, video, or message appears to come from someone familiar, the request should still be verified through another trusted communication method.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Do not rely only on a voice, video, or message to verify someone's identity. Contact the person directly using a trusted phone number or another established communication method before sending money or sensitive information.
+</p>
+
+</div>
+<!-- Example 14 -->
+
+<h2>🟦 Example 14 - Fake Casting Scam</h2>
+
+<p>
+This scenario demonstrates how attackers can impersonate entertainment companies or production teams to collect personal information or money from aspiring artists and crew members.
+</p>
+
+<div class="casting-box">
+
+<div class="casting-header">
+🎬 CASTING CALL
+</div>
+
+<div class="casting-content">
+
+<p class="casting-production">
+NEW ORIGINAL SERIES
+</p>
+
+<h3>Midnight Bangkok</h3>
+
+<p>
+You have been shortlisted for the next stage of the casting process.
+</p>
+
+<div class="casting-details">
+
+<p>
+<strong>Role:</strong> Supporting Cast
+</p>
+
+<p>
+<strong>Audition Status:</strong> Shortlisted
+</p>
+
+<p>
+<strong>Audition Date:</strong> 18 October
+</p>
+
+</div>
+
+<div class="casting-request">
+
+<h4>Complete Your Verification</h4>
+
+<p>
+Upload a copy of your government ID and pay the registration fee to confirm your audition slot.
+</p>
+
+<div class="casting-fee">
+Registration Fee: ₹2,500
+</div>
+
+<button class="casting-btn" type="button" onclick="return false;">
+Confirm Audition
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Threat Analysis -->
+
+<h2>Why This Casting Opportunity Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Unexpected Opportunity</span><br>
+The recipient is suddenly told they have been shortlisted without a clearly established casting or recruitment process.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Request for Government ID</span><br>
+A suspicious casting process may attempt to collect highly sensitive identity documents before the legitimacy of the organization has been verified.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Upfront Payment</span><br>
+The request for a registration fee is a major warning sign when presented as a condition for receiving an audition opportunity.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Impersonation Risk</span><br>
+Attackers can use the names, logos, projects, or identities of real entertainment organizations to make fraudulent opportunities appear legitimate.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Sensitive Personal Information</span><br>
+Identity documents and contact information can be valuable to attackers for identity theft, fraud, or further social-engineering attempts.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Verify the production company, casting agency, recruiter, and opportunity through independently obtained official sources. Never send identity documents or money simply because a casting opportunity appears urgent or exclusive.
+</p>
+
+</div>
+
+
+<!-- Example 15 -->
+
+<h2>🟦 Example 15 - Business Email Compromise (BEC)</h2>
+
+<p>
+This scenario demonstrates how attackers can impersonate company executives or suppliers to trick employees into making unauthorized payments or changing bank account details.
+</p>
+
+<div class="warning-box">
+
+<div class="meta-line">
+<span class="highlight">From:</span>
+ceo@company-finance-update.example
+<span class="danger-text">(Impersonated Executive)</span>
+</div>
+
+<div class="meta-line">
+<span class="highlight">Subject:</span>
+Urgent: Updated Vendor Bank Details
+</div>
+
+<div class="email-body">
+
+<p>Hello Finance Team,</p>
+
+<p>
+We are processing an urgent payment to one of our regular vendors today.
+</p>
+
+<p>
+The vendor has recently updated their bank account details. Please use the new account information for the pending payment.
+</p>
+
+<p>
+<strong>Payment Amount:</strong> ₹85,000
+</p>
+
+<p>
+Please complete the transfer as soon as possible and keep this request confidential until the transaction is completed.
+</p>
+
+<p>
+Thank you,<br>
+Chief Executive Officer
+</p>
+
+</div>
+
+</div>
+
+<h2>Why This Email Is Suspicious</h2>
+
+<div class="analysis-box">
+
+<div class="email-body">
+
+<p>
+<span class="highlight">Impersonated Executive</span><br>
+The sender claims to be the CEO, but the email address uses an unfamiliar finance-related domain.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Changed Bank Details</span><br>
+Unexpected changes to vendor bank account details can indicate an attempt to redirect legitimate business payments.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Urgent Payment Request</span><br>
+The email pressures the finance team to transfer money quickly without following the normal verification process.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Request for Confidentiality</span><br>
+Asking employees to keep a financial request secret can discourage them from checking with other authorized employees.
+</p>
+
+<hr>
+
+<p>
+<span class="highlight">Possible Financial Fraud</span><br>
+Business Email Compromise can involve impersonating executives, employees, or suppliers to manipulate business payments.
+</p>
+
+</div>
+
+</div>
+
+<div class="warning-box">
+
+<h3>⚠️ Stay Safe</h3>
+
+<p>
+Always independently verify payment requests and changes to bank details using a trusted phone number or established communication channel. Follow the organization's approval procedures before transferring money.
+</p>
+
+</div>
+
+<br><br>
+
+
+<!-- URL Risk Analyzer -->
     <!-- URL Risk Analyzer -->
 <h2>🔗 URL RISK ANALYZER (Educational Demo)</h2>
 
@@ -289,17 +1551,20 @@ Enter a website address below to check for common phishing indicators.
 This tool is for educational purposes and cannot guarantee whether a website is safe or malicious.
 </p>
 
-<p><span class="highlight">Tip:</span> Copy a website link from the email examples above and paste it here to analyze it.</p>
+<p id="urlHelp"><span class="highlight">Tip:</span> Copy a website link from the email examples above and paste it here to analyze it.</p>
 
 <div class="analysis-box">
 
 <div class="email-body">
 
+<label for="urlInput">Website URL</label>
+
 <input
 type="text"
 id="urlInput"
 class="url-input"
-placeholder="Try a website link from the email examples above">
+placeholder="Try a website link from the email examples above"
+aria-describedby="urlHelp">
 
 <br><br>
 
@@ -309,7 +1574,7 @@ Analyze URL
 
 <br><br>
 
-<p id="result" class="result-text"></p>
+<p id="result" class="result-text" role="status" aria-live="polite"></p>
 
 </div>
 
@@ -318,163 +1583,382 @@ Analyze URL
     <!-- JAVASCRIPT SECTION -->
 <script>
 
-function checkURL() {
+function checkURL(){
 
-let url = document.getElementById("urlInput").value.trim().toLowerCase();
+let input = document.getElementById("urlInput").value.trim();
+
 let result = document.getElementById("result");
 
-if(url == ""){
+if(input == ""){
 
-result.style.color = "#dc2626";
+result.style.color = "#2563eb";
+
 result.innerHTML = "Please enter a website URL.";
+
+return;
+
+}
+
+let url;
+
+try{
+
+url = new URL(input);
+
+}
+
+catch(error){
+
+result.style.color = "#2563eb";
+
+result.innerHTML = "Please enter a valid website URL.";
+
 return;
 
 }
 
 let score = 0;
+
 let indicators = [];
 
-// Check if HTTPS is used
+let protocol = url.protocol;
 
-if(url.startsWith("https://")){
+let hostname = url.hostname;
 
-indicators.push("✔ HTTPS detected.");
+let pathname = url.pathname;
+
+let search = url.search;
+
+let parts = hostname.split(".");
+
+let domain = parts.slice(-2).join(".");
+
+let subdomains = parts.length - 2;
+
+if(protocol != "http:" && protocol != "https:"){
+
+score += 3;
+
+indicators.push("✖ URL uses an unsupported or unusual protocol.");
 
 }
+
+
+
+/* Check possible look-alike domains */
+
+let trustedDomains = [
+"google.com",
+"microsoft.com",
+"amazon.com",
+"apple.com",
+"paypal.com"
+];
+
+for(let i = 0; i < trustedDomains.length; i++){
+
+let trustedName = trustedDomains[i].split(".")[0];
+
+let currentName = domain.split(".")[0];
+
+let normalizedTrusted = trustedName
+.replace(/0/g,"o")
+.replace(/1/g,"l")
+.replace(/5/g,"s");
+
+let normalizedCurrent = currentName
+.replace(/0/g,"o")
+.replace(/1/g,"l")
+.replace(/5/g,"s");
+
+if(
+normalizedCurrent.includes(normalizedTrusted) &&
+currentName != trustedName
+){
+
+score += 2;
+
+indicators.push(
+"✖ Domain may be a look-alike of " + trustedDomains[i] + "."
+);
+
+}
+
+}
+
+/* Check protocol */
+
+if(protocol == "https:"){
+
+indicators.push("✔ HTTPS is being used.");
+
+}
+
 else{
 
 score += 2;
+
 indicators.push("✖ Website does not use HTTPS.");
 
 }
 
-// Check for @ symbol
-if(url.includes("@")){
+
+/* Check IP address */
+
+if(/^(\d{1,3}\.){3}\d{1,3}$/.test(hostname)){
 
 score += 3;
-indicators.push("✖ Contains '@' symbol.");
+
+indicators.push("✖ Website uses an IP address instead of a domain name.");
 
 }
 
-// Check for suspicious words
+
+/* Check excessive subdomains */
+
+if(subdomains >= 3){
+
+score += 2;
+
+indicators.push("✖ Website contains an unusually large number of subdomains.");
+
+}
+
+
+/* Check suspicious characters */
+
+if(input.includes("@")){
+
+score += 3;
+
+indicators.push("✖ URL contains an '@' symbol.");
+
+}
+
+if(hostname.includes("_")){
+
+score++;
+
+indicators.push("✖ Hostname contains an underscore.");
+
+}
+
+
+/* Check punycode */
+
+if(hostname.includes("xn--")){
+
+score += 3;
+
+indicators.push("✖ Domain uses punycode, which can sometimes be used for look-alike domains.");
+
+}
+
+
+/* Check URL shorteners */
+
+let shorteners = [
+
+"bit.ly",
+
+"tinyurl.com",
+
+"t.co",
+
+"is.gd",
+
+"cutt.ly",
+
+"shorturl.at"
+
+];
+
+for(let i = 0; i < shorteners.length; i++){
+
+if(hostname == shorteners[i]){
+
+score += 2;
+
+indicators.push("✖ URL uses a known URL shortening service.");
+
+break;
+
+}
+
+}
+
+
+/* Check suspicious words */
+
 let words = [
+
 "login",
 "verify",
+"account",
 "secure",
 "update",
 "password",
-"bank",
 "payment",
-"money"
+"invoice",
+"billing",
+"transaction",
+"refund"
 ];
 
 for(let i = 0; i < words.length; i++){
 
-if(url.includes(words[i])){
+if(input.toLowerCase().includes(words[i])){
 
 score++;
-indicators.push("✖ Contains keyword: " + words[i]);
+
+indicators.push("✖ URL contains keyword: " + words[i]);
 
 }
 
 }
 
-// Check URL length
-if(url.length > 60){
+
+/* Check URL length */
+
+if(input.length > 100){
 
 score++;
+
 indicators.push("✖ URL is unusually long.");
 
 }
 
-// Check number of hyphens
-let hyphenCount = (url.match(/-/g) || []).length;
+
+/* Check excessive hyphens */
+
+let hyphenCount = (hostname.match(/-/g) || []).length;
 
 if(hyphenCount >= 3){
 
 score++;
-indicators.push("✖ Contains many hyphens.");
+
+indicators.push("✖ Domain contains many hyphens.");
 
 }
 
-// Check for PHP page
-if(url.includes(".php")){
 
-score++;
-indicators.push("✖ Uses a PHP page.");
+/* Check suspicious file extensions */
 
-}
-
-// Check for IP address
-if(/https?:\/\/(\d{1,3}\.){3}\d{1,3}/.test(url)){
-
-score += 3;
-indicators.push("✖ Uses an IP address instead of a domain name.");
-
-}
-
-// Check uncommon domain extensions
 if(
-url.endsWith(".xyz") ||
-url.endsWith(".top") ||
-url.endsWith(".click") ||
-url.endsWith(".link")
+
+pathname.endsWith(".php") ||
+
+pathname.endsWith(".exe") ||
+
+pathname.endsWith(".zip")
+
 ){
 
 score++;
-indicators.push("✖ Uses an uncommon domain extension.");
+
+indicators.push("✖ URL contains a potentially suspicious file type.");
 
 }
 
-// If nothing suspicious is found
-if(indicators.length == 1 && indicators[0] == "✔ HTTPS detected."){
 
-indicators.push("✔ No common phishing indicators detected.");
+/* Check suspicious query parameters */
+
+if(
+
+search.toLowerCase().includes("password") ||
+
+search.toLowerCase().includes("token") ||
+
+search.toLowerCase().includes("login")
+
+){
+
+score++;
+
+indicators.push("✖ URL contains sensitive-looking query parameters.");
 
 }
+
+
+/* No suspicious indicators */
+
+if(score == 0){
+
+indicators.push("✔ No basic suspicious indicators detected.");
+
+}
+
+
+/* Determine result */
 
 let status = "";
+
 let colour = "";
+
 let recommendation = "";
+
 
 if(score <= 1){
 
-status = "🟢 Appears Safe";
+status = "🟢 Low Suspicion";
+
 colour = "#16a34a";
 
 recommendation =
-"No obvious phishing indicators were detected. Always verify a website before entering personal information.";
+
+"No basic suspicious indicators were detected. Manual verification is still required before entering sensitive information.";
 
 }
+
 else if(score <= 4){
 
 status = "🟡 Needs Caution";
-colour = "#ca8a04";
+
+colour = "#6366f1";
 
 recommendation =
-"Some suspicious characteristics were detected. Check the website carefully before continuing.";
+
+"Some suspicious characteristics were detected. Check the domain and website carefully before continuing.";
 
 }
+
 else{
 
 status = "🔴 Suspicious";
-colour = "#dc2626";
+
+colour = "#2563eb";
 
 recommendation =
-"Several phishing indicators were detected. Avoid entering personal information until the website has been verified.";
+
+"Several suspicious characteristics were detected. Avoid entering personal information until the website has been independently verified.";
 
 }
+
+
+/* Display result */
 
 result.style.color = colour;
 
 result.innerHTML =
+
 "<span class='highlight'>Analysis Complete</span><br><br>" +
+
 "<span class='highlight'>Website Status:</span> " + status +
+
 "<br><br>" +
+
+"<span class='highlight'>Domain:</span> " + domain +
+
+"<br><br>" +
+
 "<span class='highlight'>Detected Indicators:</span><br>" +
+
 indicators.join("<br>") +
+
 "<br><br>" +
+
 "<span class='highlight'>Recommendation:</span><br>" +
+
 recommendation;
 
 }
